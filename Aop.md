@@ -1,4 +1,4 @@
-# AOP 代理层
+# AOP 控制代理层
 
 ## 描述
 
@@ -6,19 +6,44 @@
 
 `QmControllerAgentAgency`在AOP上也做了一些封装，他能够代理所有继承了`QmController`的类，这样做的好处是我们可以对所有的控制接口进行代理操作，比如我们需要做一个接口访问的日志功能实现，我们可以直接使用这些封装进行一系列的拓展。
 
-
-
 ### 实现逻辑
 
-`QmControllerAgentAgency`是代理中心，它实现了切入的相关逻辑。
+`QmControllerAgentAgency`是代理中心，它实现了切入的相关逻辑，基础会进行接口进入响应的日志信息。
 
 `QmControllerAgent`是代理接口，它提供给调用者进行一系列的业务拓展。
 
-
-
 ## 使用
 
-> 实现`QmControllerAgent`并注册到Spring容器中。
+### 添加AOP Maven依赖
+
+> Spring boot 的 AOP 支持
+
+```xml
+<dependency>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-starter-aop</artifactId>
+</dependency>
+```
+
+### @Import导入
+
+在标注了`@SpringBootApplication`的类中使用`@Import`导入`QmControllerAgentAgency`
+
+```java
+@SpringBootApplication
+@Import({
+        QmFrameworkApplication.class,
+        QmControllerAgentAgency.class
+})
+public class DemoApplication {
+    public static void main(String[] args) {
+        SpringApplication.run(DemoApplication.class, args);
+    }
+}
+
+```
+
+> 实现`QmControllerAgent`并注册到Spring IOC容器中。
 
 > 示例代码：
 

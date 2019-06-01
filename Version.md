@@ -4,8 +4,6 @@
 
 在框架中包含了对版本控制的操作，我们可以在配置中开启它。
 
-
-
 ## 配置
 
 > qm-application.properties文件中的配置
@@ -20,8 +18,6 @@ version.now=1.0.0
 version.allows-[0]:0.9.8
 version.allows-[1]:0.9.9
 ```
-
-
 
 ## 说明
 

@@ -16,7 +16,7 @@ aes.key=ohiah2019sDShdieub51h8910s
 aes.encoding=UTF-8
 #加密次数
 aes.number=1
-#※※※※※※※※※请求数据设置※※※※※※※※※
+#※※※※※※※※※请求响应设置※※※※※※※※※
 #请求数据时，根据该key名解析数据(rest风格)
 body.request.key=value
 #返回数据时，使用的最外层key名(rest风格)
@@ -37,7 +37,15 @@ version.allows-[0]:0.9.9
 request.special.uri-[0]=
 ```
 
+上述配置为框架配置基础，贯穿整个框架的相关封装。
 
+* [AES 双向对称加密](https://github.com/starmcc/qm-framework/wiki/Aes)
+
+* [请求响应消息](https://github.com/starmcc/qm-framework/wiki/ReqRes)
+
+* [版本控制](https://github.com/starmcc/qm-framework/wiki/Version)
+
+* [特殊请求过滤](https://github.com/starmcc/qm-framework/wiki/RequestFilter)
 
 ## 数据源配置文件
 
@@ -105,9 +113,13 @@ druid.exclusions=*.js,*.gif,*.jpg,*.png,*.css,*.ico,/druid/*
 druid.inMatchURL=/druid/*
 ```
 
-> 上面是默认装配的配置，在不配置的情况下，默认应用上面这一套配置方案。
+> 上面是默认装配的配置，在没有配置的情况下，默认应用上面这一套配置方案。
 >
-> 您也可以重新定义某个节点的配置，一般情况下我们只需要配置`type-name、url、username、password`即可。
+> 您也可以重新定义某个节点的配置。
+>
+> 一般情况下我们只需要配置`type-name、url、username、password`即可。
+>
+> 如下所示：
 
 ```properties
 #※※※※※※※※※※※※※※※※※※ 数据源配置 ※※※※※※※※※※※※※※※※※※

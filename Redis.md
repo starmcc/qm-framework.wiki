@@ -1,10 +1,23 @@
 # Redis 客户端
 
+## 描述
+
 框架中实现了Redis连接，让您不需要在对连接Redis进行关注，配置完连接地址，导入框架提供的配置就可以直接进行使用。
 
+## 开始使用
 
+### 添加Maven依赖
 
-## 导入配置
+> Spring boot 的 Redis 依赖
+
+```xml
+<dependency>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-starter-data-redis</artifactId>
+</dependency>
+```
+
+### @Import导入
 
 在标注了`@SpringBootApplication`中，使用`@Import`导入`QmRedisConfig`。
 
@@ -25,9 +38,7 @@ public class DemoApplication {
 }
 ```
 
-
-
-## YML配置连接
+### YML配置连接
 
 ```yaml
 spring: 
@@ -46,6 +57,6 @@ spring:
 
 
 
-## 使用
+### 调用QmRedisClient
 
 > 上述配置成功后，直接调用`QmRedisClient`即可。

@@ -105,7 +105,7 @@ aes.key=ohiah2019sDShdieub51h8910s
 aes.encoding=UTF-8
 #加密次数
 aes.number=1
-#※※※※※※※※※请求数据设置※※※※※※※※※
+#※※※※※※※※※请求响应设置※※※※※※※※※
 #请求数据时，根据该key名解析数据(rest风格)
 body.request.key=value
 #返回数据时，使用的最外层key名(rest风格)
@@ -191,7 +191,7 @@ public class DemoApplication {
 
 `QmFrameworkApplication` 是框架的主配置类，请必须导入它。
 
-`QmExceptionHandler`是全局异常配置类，导入即启用全局异常捕获，并以json的形式返回。建议导入。
+`QmExceptionHandler`是全局异常配置类，导入即启用全局异常捕获，并以`json`的形式返回。建议导入。
 
 其他配置请参考相关功能点说明。
 

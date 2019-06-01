@@ -1,6 +1,6 @@
 # 全局异常捕获
 
-## 导入使用
+## @Import导入
 
 > 使用该方法时，我们需要引入该依赖。`QmExceptionHandler`
 
