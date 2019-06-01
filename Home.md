@@ -53,10 +53,6 @@
             <scope>runtime</scope>
         </dependency>
         <dependency>
-            <groupId>org.springframework.boot</groupId>
-            <artifactId>spring-boot-starter-aop</artifactId>
-        </dependency>
-        <dependency>
             <groupId>com.starmcc</groupId>
             <artifactId>qm-framework</artifactId>
             <version>1.0.1</version>
