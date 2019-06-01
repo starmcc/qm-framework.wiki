@@ -4,45 +4,25 @@
 
 在使用前我们需要在标注了`@SpringBootApplication`的类中使用`@Import`导入`QmSpringManager`。
 
-
-
-## 导入
-
-```java
-@SpringBootApplication
-@Import({
-        QmFrameworkApplication.class,
-        QmSpringManager.class
-})
-public class DemoApplication {
-
-    public static void main(String[] args) {
-        SpringApplication.run(DemoApplication.class, args);
-    }
-
-}
-```
-
-
-
-> 导入后，我们在启动时看到如下日志信息表示导入成功
-
-```
-※※※※※※QmSpringManager设置ApplicationContext成功※※※※※※
-```
-
-
-
 ## 使用
 
-> 在任何场合中，我们都可以使用该方法获取我们所需的Bean。
+> 在任何场合中，我们都可以使用该管理器获取我们所需的Bean。
 >
-> 在一些特殊的地方我们需要注意：请时刻留意你调用时，是否在工具初始化之前。在这个方面我已头疼已久，后期会进行一些优化。
 
 ```java
 public void test (){
     UserService userService = QmSecurityManager.getBean(UserService.class);
     userService.xxxxxx
 }
+```
+
+> 在一些特殊的地方我们需要注意：请时刻留意你调用时，是否在工具初始化之前。
+>
+> 请不要在变量初始化时直接调用。
+>
+> 出现如下信息时表示该管理器已初始化成功。
+
+```
+※※※※※※QmSpringManager设置ApplicationContext成功※※※※※※
 ```
 

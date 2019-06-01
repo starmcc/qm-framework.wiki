@@ -14,7 +14,6 @@
 @SpringBootApplication
 @Import({
         QmFrameworkApplication.class,
-        QmSpringManager.class,
         QmRedisConfig.class
 })
 public class DemoApplication {
