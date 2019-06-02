@@ -115,12 +115,10 @@ version.allows-[1]:0.9.9
 request.special.uri-[0]=
  ```
 
-> 创建数据源配置文件`db.properties` 注意1.0.1版本以下`dbcp2`连接池有bug，请使用`druid`
+> 创建数据源配置文件`db.properties` 
 
 ```properties
 #※※※※※※※※※※※※※※※※※※ 数据源配置 ※※※※※※※※※※※※※※※※※※
-# 使用的连接池名称 druid / dbcp2
-type-name=druid
 # 驱动名
 driver-class-name=com.mysql.cj.jdbc.Driver
 # 连接地址

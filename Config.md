@@ -49,12 +49,8 @@ request.special.uri-[0]=
 
 ## 数据源配置文件
 
-> 1.0.1版本 `dbcp2` 有bug。请使用 `druid` 数据源
-
 ```properties
 #※※※※※※※※※※※※※※※※※※ 数据源配置 ※※※※※※※※※※※※※※※※※※
-# 使用的连接池名称 druid / dbcp2
-type-name=dbcp2
 # 驱动名
 driver-class-name=com.mysql.cj.jdbc.Driver
 # 连接地址
@@ -63,14 +59,6 @@ url=jdbc:mysql://localhost:3306/test
 username=root
 # 密码
 password=123
-
-#※※※※※※※※※※※※※※※※※※ DBCP2连接池配置 ※※※※※※※※※※※※※※※※※※
-dbcp2.max-wait-millis= 10000
-dbcp2.min-idle= 5
-dbcp2.initial-size= 5
-dbcp2.validation-query= SELECT 1 FROM DUAL
-dbcp2.connection-properties= characterencoding=utf8
-
 
 #※※※※※※※※※※※※※※※※※※ DRUID连接池配置 ※※※※※※※※※※※※※※※※※※
 # 下面为连接池的补充设置，应用到上面所有数据源中
@@ -117,14 +105,12 @@ druid.inMatchURL=/druid/*
 >
 > 您也可以重新定义某个节点的配置。
 >
-> 一般情况下我们只需要配置`type-name、url、username、password`即可。
+> 一般情况下我们只需要配置`url、username、password`即可。
 >
 > 如下所示：
 
 ```properties
 #※※※※※※※※※※※※※※※※※※ 数据源配置 ※※※※※※※※※※※※※※※※※※
-# 使用的连接池名称 druid / dbcp2
-type-name=druid
 # 连接地址
 url=jdbc:mysql://localhost:3306/test
 # 用户名
