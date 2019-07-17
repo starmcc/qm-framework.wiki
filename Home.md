@@ -14,9 +14,11 @@
 </dependency>
 ```
 
-> 注意：框架底层依赖springboot2.1.0以上版本，自行依赖spirngboot的基础配置
+> 注意：框架底层依赖springboot2.1.0以上版本。
+>
+> 已依赖`mybatis-spring-boot-starter`，`spring-boot-starter-web`
 
-> 下面是一套基础的maven配置
+> 下面是一套基础的Maven配置
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
