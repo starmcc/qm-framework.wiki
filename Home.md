@@ -10,7 +10,7 @@
 <dependency>
   <groupId>com.starmcc</groupId>
   <artifactId>qm-framework</artifactId>
-  <version>x.x.x</version>
+  <version>1.1.0</version>
 </dependency>
 ```
 
@@ -39,15 +39,6 @@
     </properties>
     <dependencies>
         <dependency>
-            <groupId>org.springframework.boot</groupId>
-            <artifactId>spring-boot-starter-web</artifactId>
-        </dependency>
-        <dependency>
-            <groupId>org.mybatis.spring.boot</groupId>
-            <artifactId>mybatis-spring-boot-starter</artifactId>
-            <version>2.0.1</version>
-        </dependency>
-        <dependency>
             <groupId>mysql</groupId>
             <artifactId>mysql-connector-java</artifactId>
             <scope>runtime</scope>
@@ -55,7 +46,7 @@
         <dependency>
             <groupId>com.starmcc</groupId>
             <artifactId>qm-framework</artifactId>
-            <version>1.0.1</version>
+            <version>1.1.0</version>
         </dependency>
     </dependencies>
 
@@ -129,7 +120,7 @@ username=root
 password=123
 ```
 
-> 这是基础的配置，数据源可进行其他拓展的配置，详细留意[【配置模板】](https://github.com/starmcc/qm-security/wiki/Config)
+> 这是基础的配置，数据源可进行其他拓展的配置，详细留意[【配置模板】](https://github.com/starmcc/qm-framework/wiki/Config)
 
 ---
 

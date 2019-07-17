@@ -6,11 +6,9 @@
 
 > 配置文件规则：
 
-key=正则表达式
+`key` = 正则表达式
 
-key.errorMsg=正则表达式校验错误时的错误提示信息。
-
-
+`key.errorMsg` = 正则表达式校验错误时的错误提示信息。
 
 ## 示例
 
@@ -22,7 +20,7 @@ key.errorMsg=正则表达式校验错误时的错误提示信息。
 username=^[A-Za-z][a-zA-Z0-9]{5,20}$
 username.errorMsg=
 # 正则表达式：验证密码 限制条件：长度为6~20位
-password=^.{6,10}$
+password=^.{6,20}$
 password.errorMsg=密码字符长度必须为6~20位!
 ```
 
@@ -30,9 +28,9 @@ password.errorMsg=密码字符长度必须为6~20位!
 
 ```java
 public String verify(String inUserName){
-    if (!QmVerifyUtil.isRegex("username", inUserName)){
+    if (!QmRegularUtils.isRegex("username", inUserName)){
         // 当方法返回false时，我们可以调用它获取错误信息。
-        return QmVerifyUtil.getErrorMsg("username");
+        return QmRegularUtils.getErrorMsg("username");
     }
     return "ok";
 }
